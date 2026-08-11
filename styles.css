@@ -1,20 +1,62 @@
-body{
+html {
+    box-sizing: border-box;
+}
+
+*,
+*::before,/* ::afterと::beforeは、疑似要素も含めるためのもの */
+*::after {
+  box-sizing: inherit;
+}
+
+body {
     font-family: Roboto;
 }
-.hero-section{
+
+header {
+    height: 50px;
+    background-color: #1f2937;
+    color: #f9faf8;
+    display: flex;
+    align-items: center;
+    padding-inline: 200px;
+}
+
+header a{
+    height: 50px;
+    background-color: inherit;
+    color: inherit;
+    display: flex;
+    align-items: center;
+    padding: 10px;
+}
+
+.logo {
+    font-weight: 700;
+    margin-right: auto;
+}
+
+.link {
+    font-weight: 200;
+}
+
+.hero-section {
     background-color: #1f2937;
     color: #f9faf8;
 }
-.info-section{
+
+.info-section {
     background-color: #f9faf8;
     color: #1f2937
 }
-.quote-section{
+
+.quote-section {
     background-color: #e5e7eb;
     color: #1f2937;
 }
-.cta-section{}
-.footer{
+
+.cta-section {}
+
+.footer {
     background-color: #1f2937;
     color: #f9faf8;
 }
