@@ -31,6 +31,7 @@ header a{
 }
 
 .logo {
+    font-size: 24px;
     font-weight: 700;
     margin-right: auto;
 }
@@ -59,6 +60,7 @@ header a{
 
 .hero-title {
     font-size: 40px;
+    font-weight: 1000;
 }
 
 .hero-cta {
@@ -82,18 +84,121 @@ header a{
 }
 
 .info-section {
+    height: 500px;
     background-color: #f9faf8;
-    color: #1f2937
+    color: #1f2937;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.info-title {
+    font-size: 35px;
+    font-weight: 600px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.info-image-box {
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+}
+
+.info-image-box > div {
+    height: 170px;
+    width: 170px;
+    border-style: solid;
+    border-width:3px;
+    border-radius: 15px;
+    border-color: #3882F6;
+}
+
+.info-text-box {
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+}
+
+.info-text-box p {
+    width: 170px;
+    text-align: center;
 }
 
 .quote-section {
+    height: 500px;
     background-color: #e5e7eb;
     color: #1f2937;
+    position: relative;
 }
 
-.cta-section {}
+.quote {
+    display: block;  
+    height: 300px;
+    width: 600px;
+    font-size: xx-large;
+    font-weight: 100;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+
+.author {
+    display: block;
+    width: fit-content;
+    font-size: large;
+    font-weight: 900;
+    margin-left: auto;
+}
+
+.cta-section {
+    color: #f9faf8;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cta-box {
+    background-color: #3882F6;
+    height: 150px;
+    width: 1000px;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    padding-inline: 20px;
+}
+
+.cta-text-box {
+    width: max-content;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.cta-text-bold {
+    font-size:x-large;
+}
+
+.cta-button {
+    display: flex;
+    padding: 10px 30px;
+    border-style: solid;
+    border-width: 3px;
+    border-radius: 5px;
+    border-color: #f9faf8;
+    justify-content: center;
+    align-items: center;
+    align-self: center;
+}
 
 .footer {
+    height: 50px;
     background-color: #1f2937;
     color: #f9faf8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
