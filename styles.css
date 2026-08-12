@@ -18,7 +18,7 @@ header {
     color: #f9faf8;
     display: flex;
     align-items: center;
-    padding-inline: 200px;
+    padding-inline: 380px;
 }
 
 header a{
@@ -42,6 +42,43 @@ header a{
 .hero-section {
     background-color: #1f2937;
     color: #f9faf8;
+    height: 500px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+.hero-content {
+    height: 300px;
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+}
+
+.hero-title {
+    font-size: 40px;
+}
+
+.hero-cta {
+    font-weight: 900;
+    background-color: #3882F6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50px;
+    width: 200px;
+    border-radius: 10px;
+}
+
+.hero-image {
+    background-color: #808080;
+    height: 300px;
+    width: 600px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .info-section {
