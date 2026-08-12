@@ -31,7 +31,7 @@ header a{
 }
 
 .logo {
-    font-size: 24px;
+    font-size: 20px;
     font-weight: 700;
     margin-right: auto;
 }
@@ -138,6 +138,7 @@ header a{
     width: 600px;
     font-size: xx-large;
     font-weight: 100;
+    font-style: italic;
     position: absolute;
     top: 50%;
     left: 50%;
